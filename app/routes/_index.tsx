@@ -1,7 +1,6 @@
-export default function Index() {
+export default function Home() {
   return (
     <div>
-      <h1>Instagram</h1>
       <p>Home Feed Coming Soon</p>
     </div>
   );
