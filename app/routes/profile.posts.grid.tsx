@@ -5,11 +5,11 @@ import { PostCard } from "~/components/PostCard";
 
 export async function loader() {
   try {
-    const response = await api.get("/tagged/grid");
+    const response = await api.get("/posts");
     return postsSchema.parse(response.data);
   } catch (error) {
-    console.error("Failed to load tagged posts:", error);
-    throw new Response("Could not load tagged posts.", { status: 500 });
+    console.error("Failed to load posts:", error);
+    throw new Response("Could not load posts.", { status: 500 });
   }
 }
 
